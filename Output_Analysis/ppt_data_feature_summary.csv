@@ -1,0 +1,61 @@
+column,dtype,missing_count,missing_percent,unique_values
+phc name,object,0,0.0,3
+age,float64,0,0.0,18
+lmp,object,0,0.0,517
+weight first,float64,0,0.0,373
+weight second,float64,0,0.0,373
+bp low,int64,0,0.0,15
+bp high,int64,0,0.0,40
+sugar high,int64,0,0.0,100
+sugar low,int64,0,0.0,129
+bp high incident,int64,0,0.0,2
+ogtt_results_1hr,int64,0,0.0,80
+ogtt_results_3hr,int64,0,0.0,112
+glucose_tolerance,object,0,0.0,2
+gestational_diabetes,int64,0,0.0,2
+weight_gain,float64,0,0.0,61
+headache,int64,0,0.0,2
+vision_change,int64,0,0.0,2
+protein_in_urine,int64,0,0.0,2
+tsh_level,float64,0,0.0,631
+t3_t4_levels,object,0,0.0,1
+rubella,object,0,0.0,1
+rubella_immunity,object,0,0.0,1
+syphilis_result,object,0,0.0,2
+hepatitis_B,object,0,0.0,2
+hiv_result,object,0,0.0,2
+blood_type,object,0,0.0,8
+anemic,int64,0,0.0,2
+rh_incompatibility,int64,0,0.0,2
+vit_b12_levels,float64,0,0.0,722
+bilirubin_creatinine,float64,0,0.0,150
+ALT,int64,0,0.0,150
+AST,int64,0,0.0,150
+fundal_height,int64,0,0.0,10
+fundal_weight,int64,0,0.0,3
+placenta_previa,int64,0,0.0,2
+upper_abdominal_pain,int64,0,0.0,2
+placenta_abruption,int64,0,0.0,2
+amniotic_fluid,int64,0,0.0,10
+edema,int64,0,0.0,2
+family_history,int64,0,0.0,2
+bp_sugar_abortion_in_family,int64,0,0.0,2
+janm_dos_in_family,int64,0,0.0,2
+preterm_family,int64,0,0.0,2
+twins_family,int64,0,0.0,2
+depression,int64,0,0.0,2
+vehicle_availability,int64,0,0.0,2
+distance_to_phc,int64,0,0.0,40
+home_chores,int64,0,0.0,2
+aborted,int64,0,0.0,2
+mother_alive_dead,int64,0,0.0,2
+maternal_height_cm,int64,0,0.0,20
+nutrition_score,int64,0,0.0,4
+early_antenatal_visits,int64,0,0.0,3
+road_access,object,0,0.0,3
+altitude,int64,0,0.0,734
+bmi,float64,0,0.0,226
+risk_category,object,0,0.0,1
+risk_percentage,int64,0,0.0,20
+abortion_prediction,int64,0,0.0,2
+maternal_mortality_prediction,int64,0,0.0,2

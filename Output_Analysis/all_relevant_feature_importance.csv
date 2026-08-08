@@ -1,0 +1,163 @@
+model,feature,importance
+Risk Random Forest,age,0.004238074619809644
+Risk Random Forest,weight first,0.00655423298042002
+Risk Random Forest,weight second,0.0074728466995139615
+Risk Random Forest,bp low,0.021932611975008228
+Risk Random Forest,bp high,0.17382535000311833
+Risk Random Forest,sugar high,0.014724633687796385
+Risk Random Forest,sugar low,0.009026226264211621
+Risk Random Forest,bp high incident,0.09365612013466487
+Risk Random Forest,ogtt_results_1hr,0.05875536445886099
+Risk Random Forest,ogtt_results_3hr,0.03215945864382399
+Risk Random Forest,glucose_tolerance,0.0018702243507271712
+Risk Random Forest,gestational_diabetes,0.00024378018488758617
+Risk Random Forest,weight_gain,0.005481119504753315
+Risk Random Forest,headache,0.0009101376890425279
+Risk Random Forest,vision_change,0.0005323484966830138
+Risk Random Forest,protein_in_urine,0.0025360599450984073
+Risk Random Forest,tsh_level,0.011960110332573106
+Risk Random Forest,t3_t4_levels,0.0034491434969683224
+Risk Random Forest,rubella,6.078792707567839e-05
+Risk Random Forest,rubella_immunity,0.0004600477430063398
+Risk Random Forest,syphilis_result,4.485234068844668e-05
+Risk Random Forest,hepatitis_B,7.314989089274509e-05
+Risk Random Forest,hiv_result,0.00011390821274349529
+Risk Random Forest,blood_type,0.0020152116757892907
+Risk Random Forest,anemic,0.01467534603129182
+Risk Random Forest,rh_incompatibility,0.0019302330104978651
+Risk Random Forest,vit_b12_levels,0.12318374414440583
+Risk Random Forest,bilirubin_creatinine,0.006842035436082019
+Risk Random Forest,ALT,0.03407338407928659
+Risk Random Forest,AST,0.03324529365408056
+Risk Random Forest,fundal_height,0.004519816243173349
+Risk Random Forest,fundal_weight,0.002319384453176223
+Risk Random Forest,placenta_previa,0.0005195490105197551
+Risk Random Forest,upper_abdominal_pain,0.0012926534645500796
+Risk Random Forest,placenta_abruption,0.0024271800387500853
+Risk Random Forest,amniotic_fluid,0.007448372853406044
+Risk Random Forest,edema,0.0026481092144581574
+Risk Random Forest,family_history,0.0007549960400597141
+Risk Random Forest,bp_sugar_abortion_in_family,0.0018116911809538643
+Risk Random Forest,janm_dos_in_family,0.0007897904008854383
+Risk Random Forest,preterm_family,0.00036314248076236384
+Risk Random Forest,twins_family,0.0010396703424183206
+Risk Random Forest,depression,0.0006681619884673163
+Risk Random Forest,vehicle_availability,0.002195505406716411
+Risk Random Forest,distance_to_phc,0.14626993669692645
+Risk Random Forest,home_chores,0.0021372548893398664
+Risk Random Forest,maternal_height_cm,0.008493716313722647
+Risk Random Forest,nutrition_score,0.018535404521160207
+Risk Random Forest,early_antenatal_visits,0.006118562521702678
+Risk Random Forest,road_access,0.0052797745816679596
+Risk Random Forest,altitude,0.014096268286658593
+Risk Random Forest,bmi,0.003693349723347628
+Risk Random Forest,cv_risk_index,0.09981673075060886
+Risk Random Forest,age_group_numeric,0.0007151409827658126
+Abortion Random Forest,age,0.025285972219288685
+Abortion Random Forest,weight first,0.03050126748093316
+Abortion Random Forest,weight second,0.03603402599559718
+Abortion Random Forest,bp low,0.04476723422855675
+Abortion Random Forest,bp high,0.06123518564583574
+Abortion Random Forest,sugar high,0.040118016387969475
+Abortion Random Forest,sugar low,0.03695727752767426
+Abortion Random Forest,bp high incident,0.01874550196870294
+Abortion Random Forest,ogtt_results_1hr,0.04396686852876405
+Abortion Random Forest,ogtt_results_3hr,0.0351564559737361
+Abortion Random Forest,glucose_tolerance,0.006465826014805603
+Abortion Random Forest,gestational_diabetes,0.006129345549866774
+Abortion Random Forest,weight_gain,0.02914230818443587
+Abortion Random Forest,headache,0.00389201722437175
+Abortion Random Forest,vision_change,0.006649105437752961
+Abortion Random Forest,protein_in_urine,0.005544284538026779
+Abortion Random Forest,tsh_level,0.028137490634609026
+Abortion Random Forest,t3_t4_levels,0.0034040951687648595
+Abortion Random Forest,rubella,0.0003879729761290298
+Abortion Random Forest,rubella_immunity,0.0032254446190041145
+Abortion Random Forest,syphilis_result,0.0011140236564343923
+Abortion Random Forest,hepatitis_B,0.0005226110669962054
+Abortion Random Forest,hiv_result,0.00048095443770537327
+Abortion Random Forest,blood_type,0.013609898092772844
+Abortion Random Forest,anemic,0.004591918129963989
+Abortion Random Forest,rh_incompatibility,0.0037122304779980487
+Abortion Random Forest,vit_b12_levels,0.03561810720448142
+Abortion Random Forest,bilirubin_creatinine,0.02640788354039117
+Abortion Random Forest,ALT,0.047788671520780424
+Abortion Random Forest,AST,0.05422392613101947
+Abortion Random Forest,fundal_height,0.020003340322115173
+Abortion Random Forest,fundal_weight,0.007111608337615579
+Abortion Random Forest,placenta_previa,0.004706813077715871
+Abortion Random Forest,upper_abdominal_pain,0.010259048545646144
+Abortion Random Forest,placenta_abruption,0.012087139381749046
+Abortion Random Forest,amniotic_fluid,0.026583939932190947
+Abortion Random Forest,edema,0.005480753135434748
+Abortion Random Forest,family_history,0.004014665369549501
+Abortion Random Forest,bp_sugar_abortion_in_family,0.0040589602646782935
+Abortion Random Forest,janm_dos_in_family,0.006275501598415245
+Abortion Random Forest,preterm_family,0.00212028437931749
+Abortion Random Forest,twins_family,0.003362689990678982
+Abortion Random Forest,depression,0.003681568029683228
+Abortion Random Forest,vehicle_availability,0.004918149418273937
+Abortion Random Forest,distance_to_phc,0.03806083474765227
+Abortion Random Forest,home_chores,0.004275779925034685
+Abortion Random Forest,maternal_height_cm,0.025902933287956658
+Abortion Random Forest,nutrition_score,0.02503017627484587
+Abortion Random Forest,early_antenatal_visits,0.02975174705273631
+Abortion Random Forest,road_access,0.009059575808506096
+Abortion Random Forest,altitude,0.03181381213347569
+Abortion Random Forest,bmi,0.03575299479903763
+Abortion Random Forest,cv_risk_index,0.025056982023348728
+Abortion Random Forest,age_group_numeric,0.00681478160097341
+Mortality Random Forest,age,0.019529062445180306
+Mortality Random Forest,weight first,0.018427243361388967
+Mortality Random Forest,weight second,0.0180077833076858
+Mortality Random Forest,bp low,0.0449263032142945
+Mortality Random Forest,bp high,0.0699854275259294
+Mortality Random Forest,sugar high,0.023744042579134376
+Mortality Random Forest,sugar low,0.025539974836749264
+Mortality Random Forest,bp high incident,0.03343980574003551
+Mortality Random Forest,ogtt_results_1hr,0.02326846058650909
+Mortality Random Forest,ogtt_results_3hr,0.0292795620775244
+Mortality Random Forest,glucose_tolerance,0.00493023298533768
+Mortality Random Forest,gestational_diabetes,0.002277539123661554
+Mortality Random Forest,weight_gain,0.02126302731262049
+Mortality Random Forest,headache,0.025443085064331173
+Mortality Random Forest,vision_change,0.004953447266548426
+Mortality Random Forest,protein_in_urine,0.020624394110423785
+Mortality Random Forest,tsh_level,0.027611559711596456
+Mortality Random Forest,t3_t4_levels,0.002154946906406596
+Mortality Random Forest,rubella,0.00021541422926604973
+Mortality Random Forest,rubella_immunity,0.0017019791153927474
+Mortality Random Forest,syphilis_result,0.000427285304195315
+Mortality Random Forest,hepatitis_B,0.004985180138625831
+Mortality Random Forest,hiv_result,0.0001560564983243775
+Mortality Random Forest,blood_type,0.010971215169763609
+Mortality Random Forest,anemic,0.005951137688144287
+Mortality Random Forest,rh_incompatibility,0.002010828768047302
+Mortality Random Forest,vit_b12_levels,0.029839836801939256
+Mortality Random Forest,bilirubin_creatinine,0.021911993096467366
+Mortality Random Forest,ALT,0.11486576602042028
+Mortality Random Forest,AST,0.10069032040011082
+Mortality Random Forest,fundal_height,0.016717101880815263
+Mortality Random Forest,fundal_weight,0.004258909223037402
+Mortality Random Forest,placenta_previa,0.0022319124894156672
+Mortality Random Forest,upper_abdominal_pain,0.004899572729367728
+Mortality Random Forest,placenta_abruption,0.019810443206118973
+Mortality Random Forest,amniotic_fluid,0.018656510139541855
+Mortality Random Forest,edema,0.003157535240912172
+Mortality Random Forest,family_history,0.00222487100936646
+Mortality Random Forest,bp_sugar_abortion_in_family,0.002842918699497068
+Mortality Random Forest,janm_dos_in_family,0.0013428275911373292
+Mortality Random Forest,preterm_family,0.001456511637652474
+Mortality Random Forest,twins_family,0.0012954604772493462
+Mortality Random Forest,depression,0.0024518919175444687
+Mortality Random Forest,vehicle_availability,0.005293181920136823
+Mortality Random Forest,distance_to_phc,0.03616669852465998
+Mortality Random Forest,home_chores,0.0026177149307484394
+Mortality Random Forest,maternal_height_cm,0.01926956947778297
+Mortality Random Forest,nutrition_score,0.01622163681642635
+Mortality Random Forest,early_antenatal_visits,0.011303931979962885
+Mortality Random Forest,road_access,0.010410556860689948
+Mortality Random Forest,altitude,0.027761162487311808
+Mortality Random Forest,bmi,0.022309671855901284
+Mortality Random Forest,cv_risk_index,0.05247899294569167
+Mortality Random Forest,age_group_numeric,0.0056875045729765815

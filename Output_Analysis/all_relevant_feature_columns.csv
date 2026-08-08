@@ -1,0 +1,55 @@
+feature
+age
+weight first
+weight second
+bp low
+bp high
+sugar high
+sugar low
+bp high incident
+ogtt_results_1hr
+ogtt_results_3hr
+glucose_tolerance
+gestational_diabetes
+weight_gain
+headache
+vision_change
+protein_in_urine
+tsh_level
+t3_t4_levels
+rubella
+rubella_immunity
+syphilis_result
+hepatitis_B
+hiv_result
+blood_type
+anemic
+rh_incompatibility
+vit_b12_levels
+bilirubin_creatinine
+ALT
+AST
+fundal_height
+fundal_weight
+placenta_previa
+upper_abdominal_pain
+placenta_abruption
+amniotic_fluid
+edema
+family_history
+bp_sugar_abortion_in_family
+janm_dos_in_family
+preterm_family
+twins_family
+depression
+vehicle_availability
+distance_to_phc
+home_chores
+maternal_height_cm
+nutrition_score
+early_antenatal_visits
+road_access
+altitude
+bmi
+cv_risk_index
+age_group_numeric
